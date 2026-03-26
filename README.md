@@ -63,16 +63,13 @@ Requires **Python 3.8+**.
 python --version   # should be 3.8 or higher
 ```
 
-### 2. Clone / unzip the project
+### 2. Clone  the project
 
 ```bash
 # If using git:
 git clone <repo-url>
 cd trading_bot
 
-# Or unzip:
-unzip trading_bot.zip && cd trading_bot
-```
 
 ### 3. Create and activate a virtual environment
 
