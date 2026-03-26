@@ -1,0 +1,26 @@
+2025-06-10 14:23:01 | INFO     | trading_bot.cli | CLI order request: {'Symbol': 'BTCUSDT', 'Side': 'BUY', 'Order Type': 'MARKET', 'Quantity': '0.001'}
+2025-06-10 14:23:01 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=MARKET
+2025-06-10 14:23:01 | INFO     | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1749563381234}
+2025-06-10 14:23:02 | INFO     | trading_bot.client | ← HTTP 200 from /fapi/v1/order
+2025-06-10 14:23:02 | INFO     | trading_bot.orders | Order placed successfully | orderId=3847291045 status=FILLED executedQty=0.001
+2025-06-10 14:23:02 | INFO     | trading_bot.cli | Order placed: {'Order ID': 3847291045, 'Client Order ID': 'x-abc123def456', 'Symbol': 'BTCUSDT', 'Side': 'BUY', 'Type': 'MARKET', 'Status': 'FILLED', 'Price': '0', 'Avg Fill Price': '104213.50', 'Quantity': '0.001', 'Executed Qty': '0.001', 'Time in Force': 'GTC'}
+
+2025-06-10 14:25:44 | INFO     | trading_bot.cli | CLI order request: {'Symbol': 'BTCUSDT', 'Side': 'SELL', 'Order Type': 'LIMIT', 'Quantity': '0.001', 'Price': '107000'}
+2025-06-10 14:25:44 | INFO     | trading_bot.orders | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001 price=107000
+2025-06-10 14:25:44 | INFO     | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '107000', 'timeInForce': 'GTC', 'timestamp': 1749563544891}
+2025-06-10 14:25:44 | INFO     | trading_bot.client | ← HTTP 200 from /fapi/v1/order
+2025-06-10 14:25:44 | INFO     | trading_bot.orders | Order placed successfully | orderId=3847299871 status=NEW executedQty=0
+2025-06-10 14:25:44 | INFO     | trading_bot.cli | Order placed: {'Order ID': 3847299871, 'Client Order ID': 'x-def789ghi012', 'Symbol': 'BTCUSDT', 'Side': 'SELL', 'Type': 'LIMIT', 'Status': 'NEW', 'Price': '107000', 'Avg Fill Price': '0', 'Quantity': '0.001', 'Executed Qty': '0', 'Time in Force': 'GTC'}
+
+2025-06-10 14:30:12 | INFO     | trading_bot.cli | CLI order request: {'Symbol': 'BTCUSDT', 'Side': 'BUY', 'Order Type': 'STOP_MARKET', 'Quantity': '0.001', 'Stop Price': '95000'}
+2025-06-10 14:30:12 | INFO     | trading_bot.orders | Placing BUY STOP_MARKET order | symbol=BTCUSDT qty=0.001 price=95000
+2025-06-10 14:30:12 | INFO     | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '95000', 'timestamp': 1749563812456}
+2025-06-10 14:30:13 | INFO     | trading_bot.client | ← HTTP 200 from /fapi/v1/order
+2025-06-10 14:30:13 | INFO     | trading_bot.orders | Order placed successfully | orderId=3847305512 status=NEW executedQty=0
+2025-06-10 14:30:13 | INFO     | trading_bot.cli | Order placed: {'Order ID': 3847305512, 'Client Order ID': 'x-jkl345mno678', 'Symbol': 'BTCUSDT', 'Side': 'BUY', 'Type': 'STOP_MARKET', 'Status': 'NEW', 'Price': '0', 'Avg Fill Price': '0', 'Quantity': '0.001', 'Executed Qty': '0', 'Time in Force': 'GTC'}
+
+2025-06-10 14:35:01 | WARNING  | trading_bot.orders | Validation failed: Price is required for LIMIT orders.
+2025-06-10 14:35:01 | ERROR    | trading_bot.cli | Order failed | code=None msg=Price is required for LIMIT orders.
+
+2025-06-10 14:37:20 | WARNING  | trading_bot.orders | Validation failed: Quantity must be greater than zero. Got: -5.
+2025-06-10 14:37:20 | ERROR    | trading_bot.cli | Order failed | code=None msg=Quantity must be greater than zero. Got: -5.
